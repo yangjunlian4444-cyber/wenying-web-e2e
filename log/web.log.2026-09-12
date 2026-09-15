@@ -1,0 +1,2 @@
+2026-09-12 23:04:38,505 INFO [test_02_register.py(test_01_register_success:26)] - 注册结果:恭喜您，注册成功！
+2026-09-12 23:04:49,088 INFO [test_02_register.py(test_02_register_fail:36)] - 注册结果:已有账号？立即登录
