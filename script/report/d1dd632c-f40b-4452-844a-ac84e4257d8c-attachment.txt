@@ -1,1 +1,0 @@
-INFO     root:test_01_login_ex_fixture.py:22 登录结果:用户名或密码不能为空
