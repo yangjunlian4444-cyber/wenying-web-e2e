@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_02_register.py:26 注册结果:恭喜您，注册成功！

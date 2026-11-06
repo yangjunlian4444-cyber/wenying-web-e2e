@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_06_credit_review.py:41 额度审核结果: 通过

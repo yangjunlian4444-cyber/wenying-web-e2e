@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_02_register.py:36 注册结果:已有账号？立即登录

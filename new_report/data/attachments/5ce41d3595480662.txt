@@ -1,2 +1,0 @@
-[32mINFO    [0m root:test_05_back_login.py:31 登录成功结果:欢迎光临,
-admin

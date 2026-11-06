@@ -1,0 +1,31 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 测试运行产物（每次执行都会重新生成，不入版本库）
+log/
+report/
+new_report/
+img/*.png
+allure-results/
+allure-report/
+*.log
+
+# 大文件（安装包等，不入版本库）
+*.apk
+*.ipa
+*.exe
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
